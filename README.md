@@ -89,6 +89,6 @@ The dataset was obtained from Kaggle. The original source URL and licence are cu
 
 ## 👩‍💻 Author
 
-**Srashti R Poojary**
+Srushti Janadri
 
 B.E. – Data Science Engineering
