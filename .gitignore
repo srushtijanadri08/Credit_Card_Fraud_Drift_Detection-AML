@@ -1,0 +1,22 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secret files
+.env
+
+# Temporary files
+.DS_Store
+*.log
+
+# Dataset - do not upload until licence is verified
+dataset/
+*.csv
